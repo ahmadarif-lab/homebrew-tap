@@ -1,6 +1,6 @@
 cask "cswapbar" do
-  version "2.9.5"
-  sha256 "85c5d47192cffa82ba0f3cf04aaf28b5cf9b86da951bf663e5cb82de8072daad"
+  version "2.9.6"
+  sha256 "96d3d649957ed48640ad35575485705f6c87b882a9a40e4cb8990ec3c1ed1e64"
 
   url "https://github.com/ahmadarif-lab/cswapbar/releases/download/v#{version}/CSwapBar.dmg"
   name "CSwapBar"
